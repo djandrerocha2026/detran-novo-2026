@@ -1,0 +1,22 @@
+
+<!DOCTYPE html>
+<html><head><title>Painel</title>
+<link rel="stylesheet" href="/static/css/style.css"></head>
+<body>
+<h1>Painel Despachante</h1>
+<a href="/logout">Sair</a>
+<form id="consultaForm">
+<input name="placa" placeholder="Placa" required>
+<input name="renavam" placeholder="Renavam" required>
+<button type="submit">Consultar</button>
+</form>
+<h2>Resultado</h2>
+<pre id="resultado"></pre>
+<h2>Historico</h2>
+<ul>
+{% for h in historico %}
+<li>{{h[0]}} - {{h[1]}}</li>
+{% endfor %}
+</ul>
+<script src="/static/js/app.js"></script>
+</body></html>
